@@ -1,0 +1,5 @@
+Model,Test accuracy
+Linear SVM,0.9333333333333333
+RBF SVM,1.0
+Quantum Kernel SVM (QSVC),0.8
+Variational Quantum Classifier (VQC),0.6666666666666666
